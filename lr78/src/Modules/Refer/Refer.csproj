@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\Module.props" />
+  <PropertyGroup>
+    <AssemblyName>REFER</AssemblyName>
+    <RootNamespace>RestaurantIS.Modules.Refer</RootNamespace>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Утилита подготовки снимков экрана для руководства пользователя:
+       запускает окна приложения на безэкранной платформе Avalonia.Headless (рендеринг Skia) и сохраняет их в PNG. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <NoWarn>$(NoWarn);NU1903</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\RestaurantIS.App\RestaurantIS.App.csproj" />
+    <ProjectReference Include="..\..\RestaurantIS.Core\RestaurantIS.Core.csproj" />
+    <PackageReference Include="Avalonia.Headless" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Skia" Version="$(AvaloniaVersion)" />
+  </ItemGroup>
+  <Import Project="..\..\Modules\CopyModules.targets" />
+</Project>

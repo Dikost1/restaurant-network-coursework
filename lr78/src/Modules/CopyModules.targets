@@ -1,0 +1,16 @@
+<Project>
+  <!-- После сборки исполняемого проекта модули-DLL копируются в подпапку Modules. -->
+  <ItemGroup>
+    <ModuleProject Include="$(MSBuildThisFileDirectory)Refer\Refer.csproj;$(MSBuildThisFileDirectory)Data\Data.csproj;$(MSBuildThisFileDirectory)Docs\Docs.csproj;$(MSBuildThisFileDirectory)Help\Help.csproj;$(MSBuildThisFileDirectory)Misc\Misc.csproj" />
+    <ProjectReference Include="@(ModuleProject)">
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <Private>false</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <Target Name="CopyModules" AfterTargets="Build">
+    <MSBuild Projects="@(ModuleProject)" Targets="GetTargetPath" Properties="Configuration=$(Configuration)">
+      <Output TaskParameter="TargetOutputs" ItemName="ModuleDll" />
+    </MSBuild>
+    <Copy SourceFiles="@(ModuleDll)" DestinationFolder="$(OutDir)Modules" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

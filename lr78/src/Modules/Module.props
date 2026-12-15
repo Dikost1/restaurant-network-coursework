@@ -1,0 +1,20 @@
+<Project>
+  <!-- Общие настройки модулей-DLL: модуль зависит только от ядра и Avalonia,
+       главный модуль (EXE) на модули не ссылается и загружает их явно (Assembly.LoadFrom). -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\RestaurantIS.Core\RestaurantIS.Core.csproj">
+      <Private>false</Private>
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </ProjectReference>
+    <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+    <PackageReference Include="Avalonia.Controls.DataGrid" Version="$(AvaloniaVersion)">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+</Project>

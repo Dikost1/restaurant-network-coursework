@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <RootNamespace>RestaurantIS.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Controls.DataGrid" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.10" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\sql\lr78_app_schema.sql" LogicalName="app_schema.sql" />
+    <EmbeddedResource Include="..\..\sql\lr78_triggers_update.sql" LogicalName="triggers_update.sql" />
+  </ItemGroup>
+</Project>

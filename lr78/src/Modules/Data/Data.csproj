@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\Module.props" />
+  <PropertyGroup>
+    <AssemblyName>DATA</AssemblyName>
+    <RootNamespace>RestaurantIS.Modules.Data</RootNamespace>
+  </PropertyGroup>
+</Project>

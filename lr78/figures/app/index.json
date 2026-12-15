@@ -1,0 +1,248 @@
+[
+  {
+    "name": "01_login",
+    "title": "Вход в систему",
+    "width": 460,
+    "height": 304
+  },
+  {
+    "name": "02_login_error",
+    "title": "Вход в систему",
+    "width": 460,
+    "height": 304
+  },
+  {
+    "name": "03_main_admin",
+    "title": "Сеть ресторанов — Ермаков Н. В. (admin)",
+    "width": 1180,
+    "height": 720
+  },
+  {
+    "name": "04_menu_refs",
+    "title": "Сеть ресторанов — Ермаков Н. В. (admin)",
+    "width": 1180,
+    "height": 720
+  },
+  {
+    "name": "05_menu_docs",
+    "title": "Сеть ресторанов — Ермаков Н. В. (admin)",
+    "width": 1180,
+    "height": 720
+  },
+  {
+    "name": "06_banks",
+    "title": "Банки",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "07_bank_add_defaults",
+    "title": "Банки: добавление записи",
+    "width": 560,
+    "height": 281
+  },
+  {
+    "name": "08_bank_validation",
+    "title": "Банки: добавление записи",
+    "width": 560,
+    "height": 349
+  },
+  {
+    "name": "08a_bank_add_filled",
+    "title": "Банки: добавление записи",
+    "width": 560,
+    "height": 281
+  },
+  {
+    "name": "08b_bank_added",
+    "title": "Банки",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "09_delete_confirm",
+    "title": "Подтверждение",
+    "width": 460,
+    "height": 114
+  },
+  {
+    "name": "10_delete_fk_error",
+    "title": "Ошибка",
+    "width": 460,
+    "height": 142
+  },
+  {
+    "name": "11_restaurants_sorted",
+    "title": "Рестораны сети",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "12_restaurant_edit",
+    "title": "Рестораны сети: изменение записи",
+    "width": 560,
+    "height": 475
+  },
+  {
+    "name": "13_restaurant_departments",
+    "title": "Подразделения — Ресторан № 1 (Ресторан «Сибирская кухня»)",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "14_employees_search",
+    "title": "Работники",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "15_deliveries",
+    "title": "Поставки",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "16_delivery_items",
+    "title": "Состав поставки — Поставка № 2 (АО «Молочная ферма «Сибирская»»)",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "17_doc_delivery_note",
+    "title": "Документ: Накладная на поставку продуктов",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "18_doc_revenue",
+    "title": "Документ: Выручка ресторанов за период",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "19_doc_stock",
+    "title": "Документ: Остатки продуктов на складах",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "20_doc_employee_card",
+    "title": "Документ: Личная карточка работника",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "21_free_query",
+    "title": "Документ: Произвольный запрос",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "22_free_query_denied",
+    "title": "Документ: Произвольный запрос",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "23_help_contents",
+    "title": "Справка — содержание",
+    "width": 980,
+    "height": 600
+  },
+  {
+    "name": "24_about",
+    "title": "О программе",
+    "width": 520,
+    "height": 326
+  },
+  {
+    "name": "25_settings",
+    "title": "Настройка",
+    "width": 520,
+    "height": 425
+  },
+  {
+    "name": "26_change_password_error",
+    "title": "Смена пароля",
+    "width": 440,
+    "height": 362
+  },
+  {
+    "name": "27_change_password",
+    "title": "Смена пароля",
+    "width": 440,
+    "height": 362
+  },
+  {
+    "name": "28_change_password_ok",
+    "title": "Смена пароля",
+    "width": 460,
+    "height": 114
+  },
+  {
+    "name": "29_users",
+    "title": "Пользователи и права",
+    "width": 1120,
+    "height": 560
+  },
+  {
+    "name": "30_rights_kitchen",
+    "title": "Права пользователя kitchen",
+    "width": 1000,
+    "height": 680
+  },
+  {
+    "name": "31_main_kitchen",
+    "title": "Сеть ресторанов — Орлова Мария Ивановна (kitchen)",
+    "width": 1180,
+    "height": 720
+  },
+  {
+    "name": "32_menu_kitchen",
+    "title": "Сеть ресторанов — Орлова Мария Ивановна (kitchen)",
+    "width": 1180,
+    "height": 720
+  },
+  {
+    "name": "33_kitchen_food_readonly",
+    "title": "Продукты питания",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "34_request_trigger_error",
+    "title": "Состав заявки: добавление записи",
+    "width": 560,
+    "height": 287
+  },
+  {
+    "name": "35_main_buyer",
+    "title": "Сеть ресторанов — Смирнов Илья Андреевич (buyer)",
+    "width": 1180,
+    "height": 720
+  },
+  {
+    "name": "36_buyer_requests",
+    "title": "Заявки ресторанов",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "37_buyer_query_denied",
+    "title": "Документ: Произвольный запрос",
+    "width": 1100,
+    "height": 760
+  },
+  {
+    "name": "38_dark_theme",
+    "title": "Продукты питания",
+    "width": 1100,
+    "height": 640
+  },
+  {
+    "name": "39_logout_login",
+    "title": "Вход в систему",
+    "width": 460,
+    "height": 304
+  }
+]

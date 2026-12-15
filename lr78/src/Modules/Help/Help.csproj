@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\Module.props" />
+  <PropertyGroup>
+    <AssemblyName>HELP</AssemblyName>
+    <RootNamespace>RestaurantIS.Modules.Help</RootNamespace>
+  </PropertyGroup>
+</Project>

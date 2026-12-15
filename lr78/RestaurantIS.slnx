@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RestaurantIS.App/RestaurantIS.App.csproj" />
+    <Project Path="src/RestaurantIS.Core/RestaurantIS.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/Data/Data.csproj" />
+    <Project Path="src/Modules/Docs/Docs.csproj" />
+    <Project Path="src/Modules/Help/Help.csproj" />
+    <Project Path="src/Modules/Misc/Misc.csproj" />
+    <Project Path="src/Modules/Refer/Refer.csproj" />
+  </Folder>
+  <Folder Name="/src/tools/">
+    <Project Path="src/tools/Screenshots/Screenshots.csproj" />
+  </Folder>
+</Solution>

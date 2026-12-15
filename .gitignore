@@ -1,0 +1,9 @@
+# сборки .NET
+bin/
+obj/
+*.user
+.vs/
+.idea/
+# служебные файлы macOS/Office
+.DS_Store
+~$*

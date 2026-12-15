@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\Module.props" />
+  <PropertyGroup>
+    <AssemblyName>MISC</AssemblyName>
+    <RootNamespace>RestaurantIS.Modules.Misc</RootNamespace>
+  </PropertyGroup>
+</Project>
